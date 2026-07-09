@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+output/
+streamlit_log*.txt
+gh_auth_log.txt
+.streamlit/secrets.toml
